@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Segurança: nada é carregado de fora e nada é enviado para lugar nenhum -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Central Lojas · Autorização</title>
+  <link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+  <main>
+    <h1>Central Lojas · Autorização</h1>
+
+    <div id="ok" hidden>
+      <p>Autorização recebida. Copie o código abaixo e cole no sistema Central Lojas, no seu computador.</p>
+      <p class="codigo" id="codigo"></p>
+      <button type="button" id="copiar">Copiar código</button>
+      <p class="aviso">O código vale por poucos minutos e só pode ser usado uma vez. Ele não funciona sem a chave secreta, que fica apenas no seu computador. Não compartilhe com ninguém.</p>
+    </div>
+
+    <div id="erro" hidden>
+      <p>Nenhum código de autorização foi recebido.</p>
+      <p class="aviso" id="detalhe"></p>
+    </div>
+
+    <footer>Esta página não guarda nem envia nenhuma informação.</footer>
+  </main>
+  <script src="callback.js"></script>
+</body>
+</html>
